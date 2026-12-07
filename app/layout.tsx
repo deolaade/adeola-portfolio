@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { siteUrl } from "@/lib/site";
 
-const title = "Adeola Adeyoyin - Product Manager & Product Designer";
+const title = "Adeola Adeyoyin - Full Stack Designer";
 const description = "Turning people\u2019s needs into thoughtful products that make life a little easier.";
 
 
@@ -15,7 +15,7 @@ const ogImage = {
   type: "image/jpeg",
   width: 1200,
   height: 630,
-  alt: "Adeola Adeyoyin, Product Manager and Product Designer",
+  alt: "Adeola Adeyoyin, Full Stack Designer",
 };
 
 // Structured data so search engines understand who the site is about.
@@ -25,7 +25,7 @@ const personJsonLd = {
   name: "Adeola Adeyoyin",
   url: siteUrl,
   image: `${siteUrl}/og-image.jpg`,
-  jobTitle: "Chief Product Officer",
+  jobTitle: "Full Stack Designer",
   description,
   worksFor: { "@type": "Organization", name: "Rezidant" },
   address: { "@type": "PostalAddress", addressLocality: "Lagos", addressCountry: "NG" },
@@ -42,9 +42,9 @@ export const metadata: Metadata = {
   creator: "Adeola Adeyoyin",
   keywords: [
     "Adeola Adeyoyin",
-    "Product Manager",
+    "Full Stack Designer",
     "Product Designer",
-    "Chief Product Officer",
+    "Product Strategy",
     "UI/UX Designer",
     "Product Design Portfolio",
     "Lagos",
