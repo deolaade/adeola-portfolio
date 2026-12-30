@@ -384,7 +384,8 @@ html.lock{overflow:hidden}
 .btn.link:hover span{border-bottom-width:0}
 .btn.link svg{width:16px;height:16px}
 .btn.link.ml{display:none}
-@media(max-width:767px){.pc-copy .btn.link.dl{display:none}.btn.link.ml{display:inline-flex;justify-self:start;align-self:start;margin-top:0}}
+/* Phones: the case study link sits above the image, so the next stacked card can't cover it. */
+@media(max-width:767px){.pc-copy .btn.link.dl{margin-top:0}}
 @media(min-width:768px){.ab{column-gap:clamp(40px,7vw,120px)}.ab>.pol{justify-self:end}}
 .section-top p{max-width:68ch}
 @media(min-width:768px) and (max-width:1023px){.section-top{flex-direction:column;align-items:flex-start}.section-top p{max-width:none}}
